@@ -1,0 +1,8 @@
+{
+  "name": "design-cook-local",
+  "owner": { "name": "benjaminthomas" },
+  "description": "Local marketplace for the design-cook plugin.",
+  "plugins": [
+    { "name": "design-cook", "source": "./", "description": "Reference-driven AI design loop with a numeric quality bar." }
+  ]
+}

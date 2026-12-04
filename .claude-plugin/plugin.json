@@ -1,0 +1,8 @@
+{
+  "name": "design-cook",
+  "version": "0.3.0",
+  "description": "AI design workflow that doesn't look AI-made: references first, mockups before code, a numeric bar, a slop ban list, and a build-render-judge loop that runs until the bar is hit.",
+  "author": { "name": "benjaminthomas" },
+  "license": "MIT",
+  "keywords": ["design", "ui", "workflow", "iteration"]
+}
