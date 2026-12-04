@@ -52,6 +52,8 @@ Score each dimension 0-100 against the references:
 | Responsiveness | 375px and 1440px both hold up |
 | Motion (only once enabled) | purposeful, smooth, matches motion refs |
 
+Colour: build palettes and tint/shade ramps in OKLCH (perceptually even lightness, unlike HSL), and judge a palette by its character (pale, muted, vivid, deep, dark) rather than hue-wheel harmony. If a colour-expert skill is installed (e.g. `meodai/skill.color-expert`), use it when building the palette and when fixing the Colour dimension.
+
 Models rate their own work too high. Expect a self-score of 99 to be worth about 66 to a human; this is why Phase 6 uses an independent judge and why the first round's scores get calibrated against the user's own opinion if they give one.
 
 ## Phase 4 - Give it run time
