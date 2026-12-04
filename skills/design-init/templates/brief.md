@@ -21,6 +21,7 @@ Build **{what}** for **{product / audience}**. The one action it must drive: **{
 - Colour mode: {light | dark | both}
 - Typography: {choice}
 - Existing brand to respect: {logo, colours, fonts, or "none"}
+- Logo: {file path | "text wordmark"}
 
 ## References (minimum bar)
 | File | Source | Take from it |

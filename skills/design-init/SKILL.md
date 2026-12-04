@@ -64,6 +64,8 @@ Extra questions for existing UI:
 
 Then ask one free-text follow-up in plain chat only if the product description or brand is still unknown: "Describe the product in one or two sentences, and list any brand colours, fonts, logo, or things you never want to see." Accept "skip".
 
+**Logo** (Fresh design only, and only when there is no existing logo): ask "Create a logo first?" with options: Use a plain text wordmark for now (Recommended) · Yes, design one with the logo-design skill · I'll provide one (Other: path or URL). On "Yes", invoke the `logo-design` skill (install: `/plugin marketplace add kaankiziltug/logo-design-skill`) and let it run to its own checkpoint; put the chosen logo file and its colours in the brief before continuing. If it is not installed, say so and fall back to the wordmark.
+
 ## Build the brief
 
 1. Fill `templates/brief.md` and save it as `design-cook/brief.md` in the project. Replace every `{…}` placeholder; nothing is left blank. Keep it under one screen. Write specifics, not adjectives ("serif display at ~80px, sans body 18px", not "elegant typography").

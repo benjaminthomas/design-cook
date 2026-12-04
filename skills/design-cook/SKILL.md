@@ -29,6 +29,7 @@ Keep the brief short. References carry the taste, not adjectives.
 - Collect 3-5 references. Use what the user gave; otherwise search Dribbble/Awwwards/Mobbin, or any inspiration MCP the session has (21st `search`, Inspo, Awwwards), or browse with Claude in Chrome.
 - Screenshot each into `design-cook/refs/` (`ref1.png` …). For each, write one line in the brief: what to take from it (layout, type scale, colour, density, a specific detail). References are the **minimum bar**, not loose inspiration.
 - Borrow structure and craft, never a site's brand, logo, copy or exact look.
+- Use the logo named in the brief. If there is none, set the product name as a plain text wordmark in the chosen type; never invent a symbol or icon logo during the run.
 
 ## Phase 2 - Mockups first
 
